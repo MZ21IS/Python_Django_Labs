@@ -1,0 +1,36 @@
+body {
+    background: #1abc9c;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    padding: 20px;
+}
+
+h1 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+h4 {
+    font-size: 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    color: #222222;
+}
+
+th, td {
+    border: 1px solid #222222;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #eeeeee;
+}
+
+img {
+    height: 30px;
+    width: auto;
+}
