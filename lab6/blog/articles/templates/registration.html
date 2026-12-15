@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'articles/css/article.css' %}">
+    <link rel="stylesheet" href="{% static 'articles/css/auth.css' %}">
+</head>
+<body>
+    <div class="header">
+        <h1>Мой учебный блог</h1>
+        <a href="{% url 'archive' %}">Все статьи</a>
+    </div>
+
+    <div class="auth-form">
+        <h2>Регистрация</h2>
+        <form method="POST">
+            {% csrf_token %}
+            <input type="text" name="username" placeholder="Логин" value="{{ form.username }}">
+            <input type="email" name="email" placeholder="Электронная почта" value="{{ form.email }}">
+            <input type="password" name="password" placeholder="Пароль">
+            <input type="password" name="password2" placeholder="Повторите пароль">
+            <input type="submit" value="Зарегистрироваться">
+        </form>
+        {% if form.errors %}
+            <p class="error">{{ form.errors }}</p>
+        {% endif %}
+        <p>Уже есть аккаунт? <a href="{% url 'user_login' %}">Войти</a></p>
+    </div>
+</body>
+</html>

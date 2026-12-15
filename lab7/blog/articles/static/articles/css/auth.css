@@ -1,0 +1,42 @@
+.auth-form {
+    width: 400px;
+    margin: 40px auto;
+    padding: 25px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.auth-form h2 {
+    text-align: center;
+}
+
+.auth-form input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #dddddd;
+    font-size: 15px;
+}
+
+.auth-form input[type="submit"] {
+    background: #ffffff;
+    color: #159b7f;
+    cursor: pointer;
+}
+
+.auth-form a {
+    color: #ffffff;
+}
+
+.auth-form .error {
+    color: #8b0000;
+    font-weight: bold;
+}
+
+@media (max-width: 500px) {
+    .auth-form {
+        width: 90%;
+    }
+}
